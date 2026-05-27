@@ -1,3 +1,6 @@
+//all connections are at the header labeled L293D
+//connect ESP32 VIN to 5V pin on robot
+//connect ESP32 GND to GND pin on robot
 
 //============== motor A ================
 #define pinDirection1 26 //IN1 pin on robot
